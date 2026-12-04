@@ -153,6 +153,7 @@
 
     <a-assets>
       <a-asset-item id="catModel" src="assets/แมวน้อย.glb"></a-asset-item>
+      <a-asset-item id="fishModel" src="assets/BarramundiFish.glb"></a-asset-item>
       <audio id="meow" src="assets/sound_garage-cat-meow-8-fx-306184.mp3" preload="auto"></audio>
     </a-assets>
 
@@ -172,6 +173,11 @@
 
         <a-box class="clickable" position="0 0 0" width="0.8" height="0.8" depth="0.4"
                material="opacity: 0; transparent: true"></a-box>
+      </a-entity>
+
+      <a-entity id="fish" position="0.4 -0.25 0.1" tap-action="caption: 🐟 อย่ากินตะ!">
+        <a-gltf-model class="clickable" src="#fishModel" position="0 -0.057 0"
+                      rotation="0 90 0" scale="0.4 0.4 0.4"></a-gltf-model>
       </a-entity>
     </a-entity>
   </a-scene>
